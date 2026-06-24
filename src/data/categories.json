@@ -1,0 +1,11 @@
+[
+  { "id": "cat_trending", "name": "Trending" },
+  { "id": "cat_foryou", "name": "For You" },
+  { "id": "cat_scifi", "name": "Sci-Fi" },
+  { "id": "cat_action", "name": "Action" },
+  { "id": "cat_thriller", "name": "Thriller" },
+  { "id": "cat_romance", "name": "Romance" },
+  { "id": "cat_drama", "name": "Drama" },
+  { "id": "cat_documentary", "name": "Documentary" },
+  { "id": "cat_anime", "name": "Anime" }
+]
